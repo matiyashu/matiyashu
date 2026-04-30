@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @matiyashu 
-- 👀 Just a Python coder who does stuff on Marketing Science, Marketing analytics, and Digital Marketing
+- 👀 Mainly using Python and does stuff on Marketing Science, Marketing analytics, and Digital Marketing
 - 💞️ I’m looking to collaborate on Marketing analytics and experimental stuff in marketing
 - 📫 Reach me at primahanuraakbar@gmail.com
 
