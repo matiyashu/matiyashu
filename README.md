@@ -1,7 +1,6 @@
-- 👋 Hi, I’m @matiyashu
-- 👀 I’m interested in Python, Marketing analytics, and Digital Marketing
-- 🌱 I’m currently learning Python, Machine Learning, and JavaScript
-- 💞️ I’m looking to collaborate on Marketing analytics
+- 👋 Hi, I’m @matiyashu 
+- 👀 Just a Python coder who does stuff on Marketing Science, Marketing analytics, and Digital Marketing
+- 💞️ I’m looking to collaborate on Marketing analytics and experimental stuff in marketing
 - 📫 Reach me at primahanuraakbar@gmail.com
 
 <!---
